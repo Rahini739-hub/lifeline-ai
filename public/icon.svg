@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8DDE3" />
+      <stop offset="100%" stop-color="#EAB9C6" />
+    </linearGradient>
+    <linearGradient id="drop" x1="170" y1="100" x2="340" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B2246" />
+      <stop offset="55%" stop-color="#6B1835" />
+      <stop offset="100%" stop-color="#3B1023" />
+    </linearGradient>
+    <linearGradient id="shine" x1="200" y1="170" x2="290" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9F8" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#F8DDE3" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)" />
+  <path d="M256 96C256 96 144 236 144 316C144 377.856 194.144 428 256 428C317.856 428 368 377.856 368 316C368 236 256 96 256 96Z" fill="url(#drop)" />
+  <path d="M214 252C200 278 192 304 198 334C202 356 218 370 232 374" stroke="url(#shine)" stroke-width="18" stroke-linecap="round" />
+  <path d="M168 320H214L232 280L258 358L282 296L298 320H344" stroke="#FFF9F8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

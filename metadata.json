@@ -1,0 +1,6 @@
+{
+  "name": "LIFELINE UI",
+  "description": "AI-powered blood donor discovery, district-wise matching, and emergency blood request platform across Tamil Nadu with Tamil and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
